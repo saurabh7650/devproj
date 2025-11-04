@@ -19,7 +19,9 @@ jobs:
         steps:
             - name: Checkout repository
               uses: actions/checkout@v4
-
+              
+            - name: enter your message here
+              run: echo "Deploying to EC2 instance..."
             - name: Ensure backend folder permissions
               uses: appleboy/ssh-action@v1.0.3
               with:
